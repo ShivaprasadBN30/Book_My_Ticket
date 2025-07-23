@@ -61,7 +61,9 @@ const Booking = () => {
         )
       }).then((res) => {
         toast.success("Booking successful")
-        navigate('/bookinglist')
+        setTimeout(()=>{
+          navigate('/bookinglist')
+        },3000)
       })
     } else {
       toast.error("Not enough seats available")

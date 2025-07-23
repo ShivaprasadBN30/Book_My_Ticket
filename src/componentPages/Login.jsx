@@ -17,7 +17,7 @@ const Login = () => {
 let navigate = useNavigate()
 
         useEffect(() => {
-    axios.get('http://localhost:3000/register')  // replace with your API URL
+    axios.get('http://localhost:3000/register')  
       .then(res => {
         setda(res.data);
       })

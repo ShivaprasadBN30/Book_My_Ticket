@@ -11,14 +11,14 @@
       "id": "2",
       "title": "KGF Chapter 2",
       "genre": "Action",
-      "seats": 65,
+      "seats": 60,
       "img": "https://m.media-amazon.com/images/S/pv-target-images/dbe30e1e25813a698e0da679a5968c380bd2d1b4e6966394d4c964c6b3301896.jpg"
     },
     {
       "id": "3",
       "title": "18th Cross ",
       "genre": "Action",
-      "seats": 59,
+      "seats": 65,
       "img": "https://tse4.mm.bing.net/th/id/OIP.My4pov6HGVHyR_6aqQUEFQHaEK?pid=Api&P=0&h=180"
     },
     {
@@ -80,31 +80,21 @@
   ],
   "booking": [
     {
-      "id": "83da",
-      "name": "Afnan",
-      "email": "afnan@gmail.com",
-      "phone": "2345678876",
-      "seats": 5,
+      "id": "0c39",
+      "name": "krupak",
+      "email": "k@123",
+      "phone": "987654345",
+      "seats": 10,
       "refID": "2",
       "title": "KGF Chapter 2",
       "type": "movies"
     },
     {
-      "id": "e93f",
-      "name": "SHIVAPRASAD BN",
-      "email": "shivaprasadnandish2003@gmail.com",
-      "phone": "09535060957",
-      "seats": 1,
-      "refID": "3",
-      "title": "18th Cross ",
-      "type": "movies"
-    },
-    {
-      "id": "28a3",
-      "name": "bhuvan",
-      "email": "b@123",
-      "phone": "987654322",
-      "seats": 10,
+      "id": "2008",
+      "name": "Prajwal",
+      "email": "prajwal@gmail.com",
+      "phone": "09876543212",
+      "seats": 5,
       "refID": "3",
       "title": "18th Cross ",
       "type": "movies"
@@ -140,7 +130,18 @@
       "name": " Bhuvan",
       "email": "b@123",
       "phone": " 9876975490"
+    },
+    {
+      "id": "bd93",
+      "name": " Krupak",
+      "email": "k@123",
+      "phone": " 89754784564"
+    },
+    {
+      "id": "5afc",
+      "name": " Prajwal",
+      "email": "prajwal@gmail.com",
+      "phone": "9876543212"
     }
-    
   ]
 }
